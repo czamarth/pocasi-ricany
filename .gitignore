@@ -1,0 +1,4 @@
+cache/
+data.json
+.claude/
+__pycache__/
